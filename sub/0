@@ -6,19 +6,19 @@
     {
       "name": "精选•全频道",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_all.m3u",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_all.m3u",
       "playerType": 1
     },
     {
       "name": "精选•IPv4",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv4.m3u",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv4.m3u",
       "playerType": 1
     },
     {
       "name": "精选•IPv6",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv6.m3u",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv6.m3u",
       "playerType": 1
     },
     {

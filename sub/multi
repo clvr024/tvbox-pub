@@ -1,23 +1,23 @@
 {
   "urls": [
     {
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/sub/0",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/sub/0",
       "name": "日常主力版 (轻快直连)"
     },
     {
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/sub/fast",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/sub/fast",
       "name": "极速精选仓"
     },
     {
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/sub/1",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/sub/1",
       "name": "本地加速版 (离线缓存资源)"
     },
     {
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/sub/2",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/sub/2",
       "name": "经典规则聚合版 (高佬 + 香雅情)"
     },
     {
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/sub/jj",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/sub/jj",
       "name": "全网精选大合集 (已去重测活)"
     }
   ]

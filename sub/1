@@ -1,67 +1,67 @@
 {
-  "spider": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/jarcache/260ed9feb9da3e76147be7ee9e017005;md5;260ed9feb9da3e76147be7ee9e017005",
+  "spider": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/260ed9feb9da3e76147be7ee9e017005;md5;260ed9feb9da3e76147be7ee9e017005",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "parses": [],
   "lives": [
     {
       "name": "精选•全频道",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_all.m3u",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_all.m3u",
       "playerType": 1
     },
     {
       "name": "精选•IPv4",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv4.m3u",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv4.m3u",
       "playerType": 1
     },
     {
       "name": "精选•IPv6",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv6.m3u",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/curated_ipv6.m3u",
       "playerType": 1
     },
     {
       "name": "Guovin•iptv",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/Guovin%E2%80%A2iptv",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Guovin%E2%80%A2iptv",
       "playerType": 1
     },
     {
       "name": "电视直播•ipv4",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD%E2%80%A2ipv4",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD%E2%80%A2ipv4",
       "playerType": 1
     },
     {
       "name": "范明明•ipv6",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2ipv6",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2ipv6",
       "playerType": 1
     },
     {
       "name": "范明明•itv",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2itv",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2itv",
       "playerType": 1
     },
     {
       "name": "综合",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/%E7%BB%BC%E5%90%88",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E7%BB%BC%E5%90%88",
       "ua": "bingcha/1.1 (mianfeifenxiang)",
       "playerType": 2
     },
     {
       "name": "Kimentanm",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/Kimentanm",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Kimentanm",
       "playerType": 2
     },
     {
       "name": "虎牙一起看",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%99%8E%E7%89%99%E4%B8%80%E8%B5%B7%E7%9C%8B",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%99%8E%E7%89%99%E4%B8%80%E8%B5%B7%E7%9C%8B",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -69,7 +69,7 @@
     {
       "name": "斗鱼一起看",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/%E6%96%97%E9%B1%BC%E4%B8%80%E8%B5%B7%E7%9C%8B",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E6%96%97%E9%B1%BC%E4%B8%80%E8%B5%B7%E7%9C%8B",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -77,7 +77,7 @@
     {
       "name": "YY轮播",
       "type": 0,
-      "url": "https://cdn.jsdmirror.com/gh/clvr024/tvbox-pub@main/tvbox/lives/YY%E8%BD%AE%E6%92%AD",
+      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/YY%E8%BD%AE%E6%92%AD",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
