@@ -1880,15 +1880,14 @@
       "changeable": 1
     },
     {
-      "key": "电影天堂",
-      "name": "影视 • 电影天堂",
+      "key": "wujin",
+      "name": "影视 • 无尽",
       "type": 1,
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "playerType": 2,
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/ace1ab7192d06f9b897e6da908d2aa63;md5;ace1ab7192d06f9b897e6da908d2aa63"
     },
     {
