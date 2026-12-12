@@ -805,6 +805,18 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/260ed9feb9da3e76147be7ee9e017005;md5;260ed9feb9da3e76147be7ee9e017005"
     },
     {
+      "key": "贱贱",
+      "name": "荐片 · P2P",
+      "type": 3,
+      "api": "csp_JPJGuard",
+      "timeout": 10,
+      "playerType": 2,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/260ed9feb9da3e76147be7ee9e017005;md5;260ed9feb9da3e76147be7ee9e017005"
+    },
+    {
       "key": "異界",
       "name": "異界",
       "type": 3,
@@ -1805,6 +1817,18 @@
       "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
       "searchable": 1,
       "changeable": 1
+    },
+    {
+      "key": "电影天堂",
+      "name": "影视 • 电影天堂",
+      "type": 1,
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/8ff7932639139ed592c55aacec6b5bc0;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "wujin",
