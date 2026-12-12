@@ -836,7 +836,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://a.nxog.top/m/tv/没了?ou=4bc",
+      "url": "https://a.nxog.top/m/tv/没了?ou=4bd",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
@@ -844,7 +844,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4bc",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4bd",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
@@ -1139,6 +1139,15 @@
       "name": "鸡坤",
       "type": 1,
       "api": "https://jkunzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "麒麟┃影音",
+      "name": "麒麟 · 影音",
+      "type": 1,
+      "api": "https://www.qlys.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -2194,6 +2203,30 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1"
     },
     {
+      "key": "采集集合",
+      "name": "采集集合+",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
+      "ext": "0",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1"
+    },
+    {
+      "key": "影视单播放",
+      "name": "影视播放",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/zh/2243.php",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1"
+    },
+    {
+      "key": "裤佬JS聚合",
+      "name": "采集 · 聚合",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
+      "searchable": 1,
+      "changeable": 1,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1"
+    },
+    {
       "key": "360_spider",
       "name": "360影视",
       "type": 3,
@@ -2374,7 +2407,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Fishdrive",
@@ -2385,7 +2418,7 @@
       "searchable": 1,
       "filterable": 1,
       "ext": "https://tc-new.z.wiki/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260715/bf45/fishdrive.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "影视工厂",
@@ -2397,7 +2430,16 @@
       "ext": {
         "分类url": "https://www.alkywg.com/"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+    },
+    {
+      "key": "異界",
+      "name": "異界",
+      "type": 3,
+      "api": "csp_Ysj",
+      "searchable": 1,
+      "changeable": 0,
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "tiantang",
@@ -2416,16 +2458,7 @@
         "大陆综艺"
       ],
       "hide": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
-    },
-    {
-      "key": "異界",
-      "name": "異界",
-      "type": 3,
-      "api": "csp_Ysj",
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "贱贱",
@@ -7197,7 +7230,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg;md5;0820e221d17afac4239893ffea24e065"
     },
     {
       "key": "快映",
@@ -7209,15 +7242,15 @@
         "host": "https://www.baidukuaiy.top",
         "ver": 3
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "豆瓣2",
-      "name": "仅限测试用，请勿演示贩卖购买，谨防上当受骗！",
+      "name": "网络收集勿演示贩卖！严谨用于任何商业用途！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "豆瓣1",
@@ -7225,7 +7258,7 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "config",
@@ -7243,7 +7276,7 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://a.nxog.top/zm/sd?b=tv",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "py_douban",
@@ -7253,7 +7286,7 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 0,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "豆瓣4",
@@ -7261,7 +7294,7 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "橘子",
@@ -7273,7 +7306,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "rfOX1voDIQhH8epBwpmIsuSqvyXCz8r+lS8mcJ/xVR1aMxpf9CY77fshWb9Qi+9wjlHTW/B2wksy6y04VuIpAozGrejSUw==",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "嗷嗚 · 彈幕 · 豆瓣",
@@ -7286,7 +7319,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "./json/douban.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "本地 · 播放",
@@ -7297,7 +7330,7 @@
       "filterable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "我的 · 挎鈳",
@@ -7309,7 +7342,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "./json/quark.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "我的 · 佰渡",
@@ -7321,7 +7354,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "./json/baidu.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "Bili · 合集",
@@ -7340,7 +7373,7 @@
         "type": "rect",
         "ratio": 1.433
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "GHub · 商店",
@@ -7352,7 +7385,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "./json/github.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "二小 · 4K",
@@ -7367,7 +7400,7 @@
         "sites": "http://erxiaofn.click,http://2xiaopan.fun,http://erxiaofn.site,https://www.erixaopan.fun,https://wexwp.cc,https://xhww.net",
         "filters": "./json/woex.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "欧哥 · 4K",
@@ -7382,7 +7415,7 @@
         "sites": "https://woog.nxog.eu.org",
         "filters": "./json/woog.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "糖心 · 秒播",
@@ -7393,7 +7426,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "伊外 · 秒播",
@@ -7404,7 +7437,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "高端 · 2K",
@@ -7415,7 +7448,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "俩BT · 2K",
@@ -7426,7 +7459,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "锦鲤 · 短剧",
@@ -7438,7 +7471,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "甜圈 · 短剧",
@@ -7450,7 +7483,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "岁岁 · 短剧",
@@ -7462,7 +7495,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "U视 · 墙外",
@@ -7473,7 +7506,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "YGP",
@@ -7483,14 +7516,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "FishConfig",
       "name": "┆设置┆中心",
       "type": 3,
       "api": "csp_FishConfig",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "ALLLive",
@@ -7498,7 +7531,7 @@
       "type": 3,
       "api": "csp_ALLLive",
       "searchable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "HonHon",
@@ -7513,7 +7546,7 @@
         "host": "https://honhon.wya6.com",
         "quality": "1080p"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "bili",
@@ -7525,7 +7558,7 @@
       "ext": {
         "cookie": ""
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "bl",
@@ -7536,7 +7569,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "Acf4n+FgSJlps29HFqyt+ECG19M+iLto9fxzwikME3YOnRFfaIWR3C9CZF+/o2jh4T6D4bOxYn8j775k1TLOsSHsG7tlKBqeENs8VhcKgZS5u7Gb8/LXYDutl7a21jsXLw==",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "jz",
@@ -7547,7 +7580,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AUeoWDxT/Sza6llGoZlPCelc2ZgSZNx8QBoJAONichQm4mIf8nslnxOIU1wrq2vvzWouK156R9sXK/CRGs6G6fc=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "XieHui",
@@ -7558,7 +7591,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AWevGJ+A/nEjquOh7v58lbo8oaOgHdJkEu7/lzGApb2ngqWSO16XNPqrmqkozIxiLHvjDaaxs61fWZUIYBZBGgQ=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "FaDai",
@@ -7569,7 +7602,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AbjGNiFc0jaPCvOXj2edU7/DIRsvVxb1/2tyMFgaoT8L4eZNchAll5NXn7xBXvEwQvvJ55Odg+IugUeNvfYtPT0=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "SuiYuan",
@@ -7580,7 +7613,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AVjYSEtEaHF+eS3NOrCubcE3f755psW6EFCg2THWgHt0uWkH1CXlE/UJ2zqohcEULrn/AlZOVuzN4V4Wt0EY3bY=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "TangPing",
@@ -7591,7 +7624,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AUVdS2Q3l8yS7JhOkMXYE1ntTJ/61k8MzQmaQMqSZBbUKDBy/udxVLxvXhNDvifvbkVTEawL3m2p9hhwbTibxnA=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "LaiChuang",
@@ -7602,7 +7635,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AVlJ4J+D/3DMzdKAQnig/9ckDSQU7H+PyPyOE/q+m7eGkaZ9YjDkVXgq17TjYCHuvJa0UinsvgwPiAVd51fKuA0=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "bandeng",
@@ -7613,7 +7646,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "ASH3HkV5cxNhNR9+uQe0sWYxUWHzEywHT3rcYOx+wsK4Jx+sBd0qMO9kFic1Rc1osAMsAsTlMgabd1Ky2kmzQ/Y=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "xiaozuo",
@@ -7624,7 +7657,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "ARRavWPOi7W2Usqhe54R+NW2sQ6CCBOYajU9bIz/WVyF75mrlP6UsAbts+o//eKOpDWbngYFUGIJGTa56hr3Hk0=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "KanJu",
@@ -7639,7 +7672,7 @@
         "site": "https://kanju.ai",
         "playname": "ly"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "夜猫",
@@ -7651,7 +7684,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "AR/RtwIvqcmx6ZGW8sbi7eFkPpUl48Y1f1lgZfeNDxJrNKwGVF/fADYHz0psPEF7KvDaccyt60bwK9lzVNUIhPUxyKFOo7u9iPyZxUTbxyAZ",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "拼图",
@@ -7663,7 +7696,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "Ad2ohQzN3yKRQEHDYDkK1JK8CL3Se9zIBI5Q4VBRKeR6pIWjoaXOktd6l4RWPQi46M/xcnQCEN8R1PIqXGBDZPds5tolkQ4pUoWAaOKxXmPk",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "嗑剧",
@@ -7674,7 +7707,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "Ab6RU4ow2BTC3y169gXHkoGyOzagKI89ksf5hxcm0/J5a7/pusSapfK8Oy6MtmlqAq8DsECmgbQ377MzwhHsU61D51ptVLqXXNu87y1TOl17",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "凝光",
@@ -7685,7 +7718,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "AbHckdJkP3IQGfQAetQhutxB3VjOrW67VMoOo8mAdc9grkAgbVv7bUgWbHKHHabksz8nJklfQrFKo56OYXkhQ936PGDo/33ZU4cnkGGALgUlbfxoJoT/TJ/KZwRlYHiajg==",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "素笺",
@@ -7696,7 +7729,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "Aaf7w5/rzYE9yZfGXQS8eAKVq3W9pLaxvlvi6ZGZLpR8O3YSm7sXFS22QD04sh5rKbTiwymnUVmJuU564xlueIWO8sp8Q1lhlLJThJy5Yert",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "长泽",
@@ -7704,7 +7737,7 @@
       "type": 3,
       "api": "csp_App88",
       "ext": "AbUqYzi9KxmcqEBrph2PStNUDPxq/XlzxDHJ/Ho29gXr8NgMOEJGFKBsrdYb5xNb+w+Xaj3203DI9YWo5wBv6zGULMNZneW1yESyfC1/S1BM",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "云岫",
@@ -7715,7 +7748,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "Af9dBxsQCjGtIKQ47cJEAnzHtmsGI04C7DCRpNBZk7hshaMWsb76puB4aGapQk4JgYpBV2BKnAQ6GRcUI+/vzYduXc8ItUUvkHR/+LR3Y+NT",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "fishhxq",
@@ -7724,7 +7757,7 @@
       "api": "csp_FishHxq",
       "searchable": 1,
       "ext": "AfEuiKVYhFJoZfX14qKZ6B/GuVuuG1J+2u0TrTgQMlT+T6fw+zkIdP0NTr6BT3Oa5aQs8EIbxPwjpG7UH/U75WM=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Kan360",
@@ -7739,7 +7772,7 @@
           "https://jx.xmflv.com/?url="
         ]
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Rebo",
@@ -7752,7 +7785,7 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "竹隐",
@@ -7763,7 +7796,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "ASOaI+0HH0pDfWQ9VwPhMaOaO+WarJ6umTa/qwrJ+cbO4qRPAyjfTVh51M3iYZq/nEN+givTp7FLvjhWgQh8WCdjm82k8bbHm80C9j41tlvo",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "玉阶",
@@ -7774,7 +7807,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "AR1skS0Mq97cRrUjisQHhwxFfgXFonkw2eX4zfToon+DcScGRXGViBnNIsG5DYOtYkAp0CTia3vGvMluKl75/eMH49CGi2ZWYJa1wyldHjNH",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "兰芷",
@@ -7782,7 +7815,7 @@
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AZd2zeWnJd10mMjpA2gpKlWDq7ggxf6XDxDuTaoinynvJ3eEi1bZPxC2qgkkAiACxISnMdRC37ODaT/tTEd9foyUox+SNWIsGzujicg5VFm7",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "疏影",
@@ -7790,7 +7823,7 @@
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AcWh+ygRkvJAOf11TNsY/RqlWx9GJlpo3j4tzpUl+u3fVki/utnqUPm2SGUaMOiuwO9ab8dc4NOr/Kone+3t4Pvvqo19sUMAcLVWyXq8gKIr",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "枕霜",
@@ -7798,7 +7831,7 @@
       "api": "csp_AppUn",
       "type": 3,
       "ext": "Ae6vu7b7i5h70Oy94HyVp82ZDRF6HrMNdCYNTQ442xkG4kY88mkG1x34awtkrrUdk56x2qehUzy3YCLubZhewqD5a5lQeSsfcnYh8z8+qVVL",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "观澜",
@@ -7806,7 +7839,7 @@
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AVV1qWzQBjKvN7CKup9rpdodlSeTxhlrSJPwshkidi4LdlbDt81YkaxBlOnImlhpaCXFZ3rlaVHkoA57wMFZIEUb0eGUhm8upw9Vw/Qq5sdr",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "孟葭",
@@ -7814,7 +7847,7 @@
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AUGjHXVq+vxRJ+qgE4Hsi3sV94g5u8cFfUgjY4diiOxY3cUhBhbqUlPOKbfo6yzjh2BrmyNZGnV3r5j/VfAvnDP1bmLlrwPQ1H2o6cF9VjrH",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "沐辞",
@@ -7822,7 +7855,7 @@
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AYdXH70UMM8plqsXPmZuN9zEJQV/2vpn2nM5OAeVwvV966SO86n0qc/65IvyNOY7I8FscuN2i4tnXSoa2eVVhCbvIzsK+OAWQcMwpKHy1zZg",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "KZN",
@@ -7831,7 +7864,7 @@
       "api": "csp_KZN",
       "searchable": 1,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "WoNiu",
@@ -7843,7 +7876,7 @@
       "ext": {
         "site": "https://wn4k.com/"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "gying",
@@ -7866,7 +7899,7 @@
           "https://www.黑客帝国.com"
         ]
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "ShuangXing",
@@ -7880,7 +7913,7 @@
         "type": "list",
         "ratio": 1.433
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "VideoX",
@@ -7890,7 +7923,7 @@
       "searchable": 1,
       "changeable": 1,
       "filterable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Duboku",
@@ -7900,7 +7933,7 @@
       "searchable": 1,
       "filterable": 1,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "DJHub",
@@ -7912,7 +7945,7 @@
       "genre": "shortdrama",
       "filterable": 1,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "AppGhg_ghg",
@@ -7923,7 +7956,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AYr9F7AdUNpxxaMgCJt9gAPT8QvrTqyZsZ/xpbyT3J0nHUzUdZ2B+yBSi22lsd4bvtxMgZD1L6+vSvAGsQknqmmjJrYKpVx/HEqmS1KsH554",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "dadun",
@@ -7934,7 +7967,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AfCX4sFyDgfHnSLJWpjt1MhGM5IXEedNZfnttre6SML2iKsHtTs9bImgNSCyhOVdiFfFQEtkTtLKBE1jHKB54K5If+HC5ogqbIKmQp/pC3aY",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "XingHui",
@@ -7946,7 +7979,7 @@
       "changeable": 1,
       "filterable": 1,
       "ext": "Add8krwC68v61DP+FKD6Jfku9NAYotb5APLK7YesWQ1matF4zi2Prh/3AY6D3ZeBGuxJg4SEuXY9n/vMa+B4fC0=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "FanShu",
@@ -7957,7 +7990,7 @@
       "quickSearch": 0,
       "filterable": 1,
       "ext": "AfcrWiL6kOmzXnbqzxhVVO34r1aA/e0g4grwfsFA8V5EPAVy9WtRO4yVFf3aC5LmzKENIEFO9aA2BMklc+wOUy4=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "XgAnime",
@@ -7967,7 +8000,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Manbo",
@@ -7978,7 +8011,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AUzH3yIWvgQkyhQw17uONTsfuN8PupZ/LJdr5C31Y/CWlzSNmarYI5kaJYN5c0p6+Oq0tXuTutQo9MHHytxulL5kmapDuAK5+2NTlpsUgBnr0tOamm69Fwb+jFDQ7VW46qf5EFY+Ea3PHzkpfeObKPM=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Gugu",
@@ -7989,7 +8022,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "ARKK6LQnl4dB2QciLugEzZ8QD2WdbeK23tPAre1QOEbbL5BfB8cV39JNfSd2+Xhcqr/z+V5To0krLYHUX7NtRtwYBC44/9ayncZMomdbv4ZCBNOUsBEedUQx7SWf1J0pE0BsLG9QlR8tURwRwx/sqT0=",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "TuXiaoBei",
@@ -7999,7 +8032,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "BeiLeHu",
@@ -8009,7 +8042,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "name": "┆笔璃┆歌曲",
@@ -8026,7 +8059,7 @@
         "type": "rect",
         "ratio": 1.433
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Sir88",
@@ -8039,7 +8072,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "QiutongTY",
@@ -8049,7 +8082,7 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "GuaziTY",
@@ -8059,7 +8092,7 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "919TY",
@@ -8069,7 +8102,7 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "TingYou",
@@ -8081,7 +8114,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Wallpaper",
@@ -8096,7 +8129,7 @@
         "type": "rect",
         "ratio": 0.56
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Nostr",
@@ -8104,7 +8137,7 @@
       "type": 3,
       "api": "csp_Nostr",
       "homePage": "https://www.252035.xyz/xs/tvbox/nostr.html",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "Jpys",
@@ -8119,7 +8152,7 @@
         "site": "https://www.ksnnhbj.com",
         "commonConfig": "./json/peizhi.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "GuaZi",
@@ -8131,7 +8164,7 @@
       "ext": {
         "commonConfig": "./json/peizhi.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "pansou | fish",
@@ -8154,7 +8187,7 @@
         },
         "commonConfig": "./json/peizhi.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "肥牛",
@@ -8174,7 +8207,7 @@
         "commonConfig": "./json/peizhi.json"
       },
       "changeable": 1,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "游戏 | 直播",
@@ -8187,7 +8220,7 @@
         "siteUrl": "https://bt.muxia.fun/api",
         "commonConfig": "./json/peizhi.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "玩偶 | 二小",
@@ -8204,7 +8237,7 @@
         ],
         "filter": "./json/wogg.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "玩偶 | 小米",
@@ -8218,7 +8251,7 @@
         "siteUrl": "https://www.milvdou.fun/",
         "filter": "./json/wogg.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "玩偶 | 多多",
@@ -8232,7 +8265,7 @@
         "siteUrl": "http://tv.yydsys.top/",
         "filter": "./json/wogg.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "玩偶 | 讴歌",
@@ -8246,7 +8279,7 @@
         "siteUrl": "https://woog.nxog.eu.org/",
         "filter": "./json/wogg.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "玩偶gg",
@@ -8265,7 +8298,7 @@
         ],
         "filter": "./json/wogg.json"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "lf_live10_min",
@@ -8277,7 +8310,7 @@
       "changeable": 1,
       "api": "./lib/lf_live10_min-output.js",
       "ext": "./json/lf_live.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "WebDAV",
@@ -8290,7 +8323,7 @@
       "timeout": 60,
       "playerType": 2,
       "ext": "./lib/webdav.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "BLSGod",
@@ -8299,7 +8332,7 @@
       "api": "csp_BLSGod",
       "changeable": 1,
       "timeout": 60,
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "直播转点播",
@@ -8308,7 +8341,7 @@
       "searchable": 0,
       "api": "./lib/live2vod.js",
       "ext": "./lib/feimaolive.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "兄弟",
@@ -8549,15 +8582,6 @@
         "type": "list"
       },
       "jar": "http://我不是.摸鱼儿.top/by/jar/moyu.php;md5;0a9c6b44a20445a9b3c2a39763ef7cf1"
-    },
-    {
-      "key": "麒麟┃影音",
-      "name": "麒麟 · 影音",
-      "type": 1,
-      "api": "https://www.qlys.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
     },
     {
       "key": "电影天堂",
@@ -8993,7 +9017,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼儿启蒙.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "益智",
@@ -9004,7 +9028,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/益智动画.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "幼小衔接",
@@ -9015,7 +9039,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼小衔接.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "小灯塔",
@@ -9026,7 +9050,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔百科.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "小灯塔科学",
@@ -9037,7 +9061,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔科学.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "小灯塔地理",
@@ -9048,7 +9072,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔地理.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "小灯塔人文",
@@ -9059,7 +9083,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔人文.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "儿童拼音",
@@ -9070,7 +9094,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童拼音.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "儿童识字",
@@ -9081,7 +9105,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童识字.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "儿童英语",
@@ -9092,7 +9116,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童英语.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "儿童硬笔",
@@ -9103,7 +9127,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童硬笔.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "儿童思维",
@@ -9114,7 +9138,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童思维.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "儿童口才",
@@ -9125,7 +9149,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童口才.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "儿童编程",
@@ -9136,7 +9160,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童编程.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "儿童武术",
@@ -9147,7 +9171,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童武术.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "兴趣培养",
@@ -9158,7 +9182,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/兴趣培养.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "py_cctv_1",
@@ -9169,7 +9193,7 @@
       "quickSearch": 0,
       "filterable": 1,
       "ext": "https://download.kstore.space/download/3313/mao/py_cctv_1.py",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "ysjd",
@@ -9180,7 +9204,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/央视经典.json",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "wencai",
@@ -9189,7 +9213,7 @@
       "api": "csp_WenCai",
       "searchable": 1,
       "ext": "https://www.tjrongze.com,https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.jiabaide.cn",
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "BiliHeji",
@@ -9206,7 +9230,7 @@
         "type": "rect",
         "ratio": 1.433
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "TingBookJinXia",
@@ -9220,7 +9244,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
       "key": "酷影视",
