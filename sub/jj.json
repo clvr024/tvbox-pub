@@ -2421,6 +2421,25 @@
       "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
+      "key": "tiantang",
+      "name": "天堂 · 资源",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "战争片",
+        "国产剧",
+        "大陆综艺"
+      ],
+      "hide": 1,
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+    },
+    {
       "key": "影视工厂",
       "name": "影视工厂 · 御-无推荐",
       "type": 3,
@@ -2439,25 +2458,6 @@
       "api": "csp_Ysj",
       "searchable": 1,
       "changeable": 0,
-      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
-    },
-    {
-      "key": "tiantang",
-      "name": "天堂 · 资源",
-      "type": 1,
-      "api": "https://api.dyttcj.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "战争片",
-        "国产剧",
-        "大陆综艺"
-      ],
-      "hide": 1,
       "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
@@ -7246,7 +7246,7 @@
     },
     {
       "key": "豆瓣2",
-      "name": "网络收集勿演示贩卖！严谨用于任何商业用途！",
+      "name": "免费仅限测试用，如有收费,直接找退款！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
@@ -7294,18 +7294,6 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
-    },
-    {
-      "key": "橘子",
-      "name": "橘子 · 多线",
-      "type": 3,
-      "api": "csp_AppSxGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "rfOX1voDIQhH8epBwpmIsuSqvyXCz8r+lS8mcJ/xVR1aMxpf9CY77fshWb9Qi+9wjlHTW/B2wksy6y04VuIpAozGrejSUw==",
       "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
@@ -7506,6 +7494,18 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
+    },
+    {
+      "key": "橘子",
+      "name": "橘子 · 多线",
+      "type": 3,
+      "api": "csp_AppSxGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "rfOX1voDIQhH8epBwpmIsuSqvyXCz8r+lS8mcJ/xVR1aMxpf9CY77fshWb9Qi+9wjlHTW/B2wksy6y04VuIpAozGrejSUw==",
       "jar": "./jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0"
     },
     {
