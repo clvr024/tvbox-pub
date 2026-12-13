@@ -104,15 +104,6 @@
       "filterable": 0
     },
     {
-      "key": "麒麟┃影音",
-      "name": "麒麟 · 影音",
-      "type": 1,
-      "api": "https://www.qlys.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "点我切源",
       "name": "片单 · <修复所有>",
       "type": 3,
@@ -428,6 +419,15 @@
       "ext": {
         "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
       }
+    },
+    {
+      "key": "麒麟┃影音",
+      "name": "麒麟 · 影音",
+      "type": 1,
+      "api": "https://www.qlys.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     }
   ]
 }
