@@ -1,5 +1,5 @@
 {
-  "spider": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/437b0e3b2f91eeeeaa1adc73fca4f8d6;md5;437b0e3b2f91eeeeaa1adc73fca4f8d6",
+  "spider": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/e92ad96b0da5e4f352274fd3432d7206;md5;e92ad96b0da5e4f352274fd3432d7206",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "parses": [],
   "lives": [
@@ -49,28 +49,10 @@
       "changeable": 0
     },
     {
-      "key": "360资源",
-      "name": "360资源",
+      "key": "360",
+      "name": "360",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "🎀红牛┃采集",
-      "name": "红牛",
-      "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "🌼如意┃影视🌼",
-      "name": "如意 · 影视🌼",
-      "type": 1,
-      "api": "http://cj.rycjapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -85,8 +67,26 @@
       "filterable": 0
     },
     {
+      "key": "金鹰资源",
+      "name": "金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "大奶子 | 采集",
+      "name": "大奶子",
+      "type": 1,
+      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "点我切源",
-      "name": "片单 · <Fix夸父 AI 瓜子>",
+      "name": "片单 · <Fix夸父AI瓜子看球>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
