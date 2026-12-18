@@ -1,5 +1,5 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/fd42f17c8d38ac452e0ae01adf5ffaa6.jpg;md5;f9eec120d4f378ea98005b85d7fd9f9c",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/31791af16649cf1991ba283fd1efee8a.jpg;md5;437b0e3b2f91eeeeaa1adc73fca4f8d6",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "parses": [],
   "lives": [
@@ -79,10 +79,10 @@
       "changeable": 0
     },
     {
-      "key": "🦚360┃采集",
-      "name": "360",
+      "key": "360资源",
+      "name": "360资源",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod?",
+      "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -97,28 +97,19 @@
       "filterable": 0
     },
     {
+      "key": "🌼如意┃影视🌼",
+      "name": "如意 · 影视🌼",
+      "type": 1,
+      "api": "http://cj.rycjapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "鸡坤 | 采集",
       "name": "鸡坤",
       "type": 1,
       "api": "https://jkunzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "大奶子 | 采集",
-      "name": "大奶子",
-      "type": 1,
-      "api": "https://apidanaizi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "金鹰资源",
-      "name": "金鹰资源",
-      "type": 1,
-      "api": "https://jyzyapi.com/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
