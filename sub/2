@@ -320,42 +320,10 @@
       "playerType": 1
     },
     {
-      "name": "Guovin•iptv",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Guovin%E2%80%A2iptv",
-      "playerType": 1
-    },
-    {
-      "name": "电视直播•ipv4",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD%E2%80%A2ipv4",
-      "playerType": 1
-    },
-    {
-      "name": "范明明•ipv6",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2ipv6",
-      "playerType": 1
-    },
-    {
-      "name": "范明明•itv",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2itv",
-      "playerType": 1
-    },
-    {
       "name": "初秋语•综合",
       "type": 0,
       "url": "./list.txt",
       "playerType": 2,
-      "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
-      "name": "Ray•综合",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Ray%E2%80%A2%E7%BB%BC%E5%90%88",
-      "playerType": 1,
       "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
@@ -367,45 +335,12 @@
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
     {
-      "name": "YuanHsing•油管",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/YuanHsing%E2%80%A2%E6%B2%B9%E7%AE%A1",
-      "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
-      "name": "BMCH",
-      "type": "0",
-      "pass": true,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/BMCH",
-      "epg": "https://epg.v1.mk/json?ch={name}&date={date}",
-      "logo": "https://epg.v1.mk/logo/{name}.png"
-    },
-    {
-      "name": "Tianmu",
-      "type": "0",
-      "pass": true,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/Tianmu",
-      "epg": "https://epg.v1.mk/json?ch={name}&date={date}",
-      "logo": "https://epg.v1.mk/logo/{name}.png"
-    },
-    {
       "name": "live",
       "type": 0,
       "url": "./tvlive.txt",
       "playerType": 1,
       "ua": "okhttp/3.15",
       "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
-      "name": "live",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/live",
-      "playerType": 1,
-      "ua": "okhttp/3.8.1",
-      "timeout": 20,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
     {
@@ -419,87 +354,10 @@
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
     {
-      "name": "zbds",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/zbds",
-      "playerType": 1,
-      "ua": "okhttp/3.8.1",
-      "timeout": 20,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
-      "name": "cntv",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/cntv",
-      "playerType": 1,
-      "ua": "okhttp/3.8.1",
-      "timeout": 20,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
-      "name": "中文",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E4%B8%AD%E6%96%87",
-      "playerType": 1,
-      "ua": "okhttp/3.8.1",
-      "timeout": 20,
-      "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
-      "name": "范明明•ipv6",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2ipv6",
-      "playerType": 2,
-      "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
-      "name": "YueChan•综合",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/YueChan%E2%80%A2%E7%BB%BC%E5%90%88",
-      "playerType": 1,
-      "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
       "name": "初秋语•电台",
       "type": 0,
       "url": "./radio.txt",
       "playerType": 1
-    },
-    {
-      "name": "范明明•电台1",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2%E7%94%B5%E5%8F%B01",
-      "playerType": 1
-    },
-    {
-      "name": "范明明•电台2",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/%E8%8C%83%E6%98%8E%E6%98%8E%E2%80%A2%E7%94%B5%E5%8F%B02",
-      "playerType": 1
-    },
-    {
-      "name": "16万•MV",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/16%E4%B8%87%E2%80%A2MV"
-    },
-    {
-      "name": "V4聚合（卡顿请按左┃右键换线）",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/V4%E8%81%9A%E5%90%88%EF%BC%88%E5%8D%A1%E9%A1%BF%E8%AF%B7%E6%8C%89%E5%B7%A6%E2%94%83%E5%8F%B3%E9%94%AE%E6%8D%A2%E7%BA%BF%EF%BC%89",
-      "playerType": 2,
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.v1.mk/logo/{name}.png"
-    },
-    {
-      "name": "V6范明明",
-      "type": 0,
-      "url": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/lives/V6%E8%8C%83%E6%98%8E%E6%98%8E",
-      "playerType": 2
     },
     {
       "name": "初秋语",
@@ -886,6 +744,17 @@
       "name": "影视 • 360",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/35d80c1b3f91166cb3f05209218755db;md5;35d80c1b3f91166cb3f05209218755db"
+    },
+    {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -1929,18 +1798,6 @@
       "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
       "searchable": 1,
       "changeable": 1
-    },
-    {
-      "key": "电影天堂",
-      "name": "影视 • 电影天堂",
-      "type": 1,
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playerType": 2,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/35d80c1b3f91166cb3f05209218755db;md5;35d80c1b3f91166cb3f05209218755db"
     },
     {
       "key": "极速资源",
