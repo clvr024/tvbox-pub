@@ -1779,42 +1779,6 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
-      "key": "河马短剧",
-      "name": "河马 • 短剧",
-      "type": 3,
-      "api": "csp_ShortHema",
-      "genre": "shortdrama",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
-    },
-    {
-      "key": "瓜子影视",
-      "name": "瓜子 • 影视",
-      "type": 3,
-      "api": "csp_Gz360",
-      "ext": {
-        "site": [
-          "https://sdapi.wjwyms.com",
-          "https://apinew.uozvr.com",
-          "https://api.w32z7vtd.com",
-          "https://apinew.qksov.com",
-          "https://apinew.qwepe.com",
-          "https://gzapi.45366fut.com",
-          "https://gzapi.n55zw7th.com",
-          "https://gzapi.tt9butrf.com",
-          "https://gzapi.unggfd5u.com"
-        ]
-      },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
-    },
-    {
-      "key": "金牌影视",
-      "name": "金牌 • 影视",
-      "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
-    },
-    {
       "key": "1905",
       "name": "1905 • 影视",
       "type": 3,
@@ -1894,17 +1858,6 @@
       "name": "影视 • 巨量",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/203eca880ed0453827e4bd1c3d0e8635;md5;203eca880ed0453827e4bd1c3d0e8635"
-    },
-    {
-      "key": "wujin",
-      "name": "影视 • 无尽",
-      "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
