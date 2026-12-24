@@ -1143,6 +1143,27 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
+      "key": "华谊",
+      "name": "华谊 • APP",
+      "type": 3,
+      "api": "csp_AppDrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "appName": "华谊",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.lxf.sncgtzxyx",
+        "host": "",
+        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
+        "version": "6.0.0.1",
+        "decrypt": "0"
+      },
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
       "key": "苹果",
       "name": "苹果 • APP",
       "type": 3,
@@ -1196,37 +1217,6 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
-      "key": "指南",
-      "name": "指南 • 4K",
-      "type": 3,
-      "api": "csp_4KZhinan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://4kzn.com"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
-      "key": "茉莉",
-      "name": "茉莉 • 4K",
-      "type": 3,
-      "api": "csp_HDmoli",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://www.hdmoli.com",
-          "https://www.hdmoli.pro"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
       "key": "即刻",
       "name": "即刻 • 4K",
       "type": 3,
@@ -1274,6 +1264,16 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
+      "key": "1905",
+      "name": "1905 • 影视",
+      "type": 3,
+      "api": "csp_Web1905",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
       "key": "稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
@@ -1285,6 +1285,13 @@
       "name": "吉里 • 动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
+      "key": "漫国动漫",
+      "name": "漫国 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeGHG",
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
@@ -1323,6 +1330,20 @@
       "changeable": 0,
       "style": {
         "type": "list"
+      },
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
+      "key": "兔小贝",
+      "name": "兔小贝 • 儿童",
+      "type": 3,
+      "api": "csp_TuXiaoBei",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.618
       },
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
@@ -1863,6 +1884,16 @@
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
+      "key": "1905",
+      "name": "1905 • 影视",
+      "type": 3,
+      "api": "csp_Web1905",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
       "key": "稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
@@ -1874,6 +1905,13 @@
       "name": "吉里 • 动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
+      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
+      "key": "漫国动漫",
+      "name": "漫国 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeGHG",
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
@@ -1912,6 +1950,20 @@
       "changeable": 0,
       "style": {
         "type": "list"
+      },
+      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
+      "key": "兔小贝",
+      "name": "兔小贝 • 儿童",
+      "type": 3,
+      "api": "csp_TuXiaoBei",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.618
       },
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
@@ -1983,6 +2035,16 @@
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
+      "key": "1905",
+      "name": "1905 • 影视",
+      "type": 3,
+      "api": "csp_Web1905",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
       "key": "稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
@@ -1994,6 +2056,13 @@
       "name": "吉里 • 动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
+      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
+      "key": "漫国动漫",
+      "name": "漫国 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeGHG",
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
@@ -2032,6 +2101,20 @@
       "changeable": 0,
       "style": {
         "type": "list"
+      },
+      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
+      "key": "兔小贝",
+      "name": "兔小贝 • 儿童",
+      "type": 3,
+      "api": "csp_TuXiaoBei",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.618
       },
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
@@ -2550,6 +2633,16 @@
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
+      "key": "1905",
+      "name": "1905｜弹幕",
+      "type": 3,
+      "api": "csp_Web1905",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
       "key": "爱看机器人",
       "name": "爱看｜弹幕",
       "type": 3,
@@ -2581,17 +2674,6 @@
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
-      "key": "指南",
-      "name": "指南｜4K弹幕",
-      "type": 3,
-      "api": "csp_4KZhinan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 60,
-      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
-    },
-    {
       "key": "人人",
       "name": "人人｜4K弹幕",
       "type": 3,
@@ -2600,6 +2682,20 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 60,
+      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
+      "key": "漫国动漫",
+      "name": "漫国丨动漫资源",
+      "type": 3,
+      "searchable": 1,
+      "api": "csp_AppSy",
+      "ext": {
+        "site": "https://dm-1255775577.cos.ap-guangzhou.myqcloud.com/dmg/api.txt",
+        "siteKey": "rectangleadsadxa",
+        "listKey": "aassddwwxxllsx1x",
+        "parsesKey": "aassddwwxxllsx1x"
+      },
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
@@ -2626,20 +2722,6 @@
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
-      "key": "茉莉",
-      "name": "茉莉｜APP",
-      "type": 3,
-      "searchable": 1,
-      "changeable": 1,
-      "api": "csp_AppGet",
-      "ext": {
-        "site": "https://gitee.com/wmmoliill/wimg/raw/master/img/bk/9.txt",
-        "dataKey": "88689667dce61725",
-        "dataIv": "88689667dce61725"
-      },
-      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
-    },
-    {
       "key": "三六零",
       "name": "三六零｜视频",
       "type": 3,
@@ -2654,6 +2736,16 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
+      "key": "1905",
+      "name": "1905｜影视",
+      "type": 3,
+      "api": "csp_Web1905",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
       "jar": "./spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
@@ -2724,6 +2816,16 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/979a0f38641dc90f27fcb0f1209cf025;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
+      "key": "1905",
+      "name": "1905 • 影视",
+      "type": 3,
+      "api": "csp_Web1905",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/979a0f38641dc90f27fcb0f1209cf025;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
       "key": "稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
@@ -2735,6 +2837,13 @@
       "name": "吉里 • 动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/979a0f38641dc90f27fcb0f1209cf025;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
+      "key": "漫国动漫",
+      "name": "漫国 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeGHG",
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/979a0f38641dc90f27fcb0f1209cf025;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
@@ -2773,6 +2882,20 @@
       "changeable": 0,
       "style": {
         "type": "list"
+      },
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/979a0f38641dc90f27fcb0f1209cf025;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
+      "key": "兔小贝",
+      "name": "兔小贝 • 儿童",
+      "type": 3,
+      "api": "csp_TuXiaoBei",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.618
       },
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/979a0f38641dc90f27fcb0f1209cf025;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
@@ -2832,6 +2955,16 @@
       "changeable": 1,
       "ext": "https://www.zxzjhd.com/",
       "jar": "http://我不是.摸鱼儿.top/by/jar/moyu.php;md5;0a9c6b44a20445a9b3c2a39763ef7cf1"
+    },
+    {
+      "key": "1905",
+      "name": "1905 · 纯净 · 蓝光",
+      "type": 3,
+      "api": "csp_Web1905",
+      "jar": "http://我不是.摸鱼儿.top/by/jar/moyuer.php;md5;b752cad81649bf070c934c423c3a1b86",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
     },
     {
       "key": "mutefun",
