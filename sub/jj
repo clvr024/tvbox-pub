@@ -808,14 +808,6 @@
       "timeout": 10
     },
     {
-      "name": "tv",
-      "type": 0,
-      "url": "https://a.nxog.top/m/tv/没了?ou=4c9",
-      "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
-      "playerType": 2,
-      "timeout": 10
-    },
-    {
       "name": "最强国内直播(合并版)",
       "type": 0,
       "url": "http://127.0.0.1:10079/c/3600/null/http://127.0.0.1:35456/all.m3u",
@@ -1003,6 +995,14 @@
       "name": "YTLive",
       "type": 0,
       "url": "./lib/yo21.txt"
+    },
+    {
+      "name": "tv",
+      "type": 0,
+      "url": "https://a.nxog.top/m/tv/没了?ou=4c9",
+      "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
+      "playerType": 2,
+      "timeout": 10
     },
     {
       "name": "tv",
@@ -1464,6 +1464,28 @@
       "name": "影视 • 巨量",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
+      "key": "wujin",
+      "name": "影视 • 无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -2176,30 +2198,6 @@
       "jar": "https://tv.菜妮丝.top/jar/feimao0528.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
     },
     {
-      "key": "采集集合",
-      "name": "采集集合+",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
-      "ext": "0",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
-      "key": "影视单播放",
-      "name": "影视播放",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/zh/2243.php",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
-      "key": "裤佬JS聚合",
-      "name": "采集 · 聚合",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
-      "searchable": 1,
-      "changeable": 1,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
       "key": "360_spider",
       "name": "360影视",
       "type": 3,
@@ -2207,17 +2205,6 @@
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
-      "key": "csp_XYQHiker_兔小贝2",
-      "name": "兔小贝2(XYQH)",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 0,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/%E5%85%94%E5%B0%8F%E8%B4%9D2.json",
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
@@ -2494,6 +2481,15 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/eed040a6247f375adbff7ec181f8e0d6;md5;eed040a6247f375adbff7ec181f8e0d6"
     },
     {
+      "key": "異界",
+      "name": "異界",
+      "type": 3,
+      "api": "csp_Ysj",
+      "searchable": 1,
+      "changeable": 0,
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
+    },
+    {
       "key": "GuaZi",
       "name": "瓜子影视",
       "type": 3,
@@ -2503,7 +2499,7 @@
       "ext": {
         "commonConfig": "./json/peizhi.json"
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "玩偶 | 多多",
@@ -2517,16 +2513,7 @@
         "siteUrl": "http://tv.yydsys.top/",
         "filter": "./json/wogg.json"
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
-    },
-    {
-      "key": "異界",
-      "name": "異界",
-      "type": 3,
-      "api": "csp_Ysj",
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "tiantang",
@@ -2545,7 +2532,7 @@
         "大陆综艺"
       ],
       "hide": 1,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "mutefun",
@@ -2572,6 +2559,15 @@
         "ratio": 1.433
       },
       "ext": "https://tuxiaobei.com"
+    },
+    {
+      "key": "vnzyz.com",
+      "name": "越南",
+      "type": 1,
+      "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "filterable": 1,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/68c5f3520b33837ef177900f8bc0b2b2;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "fhapi9.com",
@@ -7803,15 +7799,54 @@
         "host": "https://www.baidukuaiy.top",
         "ver": 3
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
+    },
+    {
+      "key": "Nostr",
+      "name": "Nostr推荐",
+      "type": 3,
+      "api": "csp_Nostr",
+      "homePage": "https://www.252035.xyz/xs/tvbox/nostr.html",
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
+    },
+    {
+      "key": "WebDAV",
+      "name": "WebDAV[jar]",
+      "type": 3,
+      "api": "csp_WebDAV",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "playerType": 2,
+      "ext": "./lib/webdav.json",
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
+    },
+    {
+      "key": "BLSGod",
+      "name": "BLSGod · 磁",
+      "type": 3,
+      "api": "csp_BLSGod",
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
+    },
+    {
+      "key": "直播转点播",
+      "name": "电视 · 直播",
+      "type": 3,
+      "searchable": 0,
+      "api": "./lib/live2vod.js",
+      "ext": "./lib/feimaolive.json",
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "豆瓣2",
-      "name": "免费仅限测试用，如有收费,直接找退款！",
+      "name": "网络收集免费仅限测试用内置接口会崩溃！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "豆瓣1",
@@ -7819,7 +7854,7 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "config",
@@ -7837,7 +7872,7 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://a.nxog.top/zm/sd?b=tv",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "py_douban",
@@ -7847,7 +7882,7 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 0,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "豆瓣4",
@@ -7855,15 +7890,7 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
-    },
-    {
-      "key": "Nostr",
-      "name": "Nostr推荐",
-      "type": 3,
-      "api": "csp_Nostr",
-      "homePage": "https://www.252035.xyz/xs/tvbox/nostr.html",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "游戏 | 直播",
@@ -7876,7 +7903,7 @@
         "siteUrl": "https://bt.muxia.fun/api",
         "commonConfig": "./json/peizhi.json"
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "玩偶 | 二小",
@@ -7893,7 +7920,7 @@
         ],
         "filter": "./json/wogg.json"
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "玩偶 | 小米",
@@ -7907,7 +7934,7 @@
         "siteUrl": "https://www.milvdou.fun/",
         "filter": "./json/wogg.json"
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "lf_live10_min",
@@ -7919,38 +7946,7 @@
       "changeable": 1,
       "api": "./lib/lf_live10_min-output.js",
       "ext": "./json/lf_live.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
-    },
-    {
-      "key": "WebDAV",
-      "name": "WebDAV[jar]",
-      "type": 3,
-      "api": "csp_WebDAV",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "timeout": 60,
-      "playerType": 2,
-      "ext": "./lib/webdav.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
-    },
-    {
-      "key": "BLSGod",
-      "name": "BLSGod · 磁",
-      "type": 3,
-      "api": "csp_BLSGod",
-      "changeable": 1,
-      "timeout": 60,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
-    },
-    {
-      "key": "直播转点播",
-      "name": "电视 · 直播",
-      "type": 3,
-      "searchable": 0,
-      "api": "./lib/live2vod.js",
-      "ext": "./lib/feimaolive.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "┆笔璃┆歌曲",
@@ -7967,7 +7963,7 @@
         "type": "rect",
         "ratio": 1.433
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "嗷嗚 · 彈幕 · 豆瓣",
@@ -7980,7 +7976,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "./json/douban.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "本地 · 播放",
@@ -7991,7 +7987,7 @@
       "filterable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "我的 · 挎鈳",
@@ -8003,7 +7999,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "./json/quark.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "我的 · 佰渡",
@@ -8015,7 +8011,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "./json/baidu.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "Bili · 合集",
@@ -8034,7 +8030,7 @@
         "type": "rect",
         "ratio": 1.433
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "GHub · 商店",
@@ -8046,7 +8042,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "./json/github.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "二小 · 4K",
@@ -8061,7 +8057,7 @@
         "sites": "http://erxiaofn.click,http://2xiaopan.fun,http://erxiaofn.site,https://www.erixaopan.fun,https://wexwp.cc,https://xhww.net",
         "filters": "./json/woex.json"
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "欧哥 · 4K",
@@ -8076,7 +8072,7 @@
         "sites": "https://woog.nxog.eu.org",
         "filters": "./json/woog.json"
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "糖心 · 秒播",
@@ -8087,7 +8083,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "伊外 · 秒播",
@@ -8098,7 +8094,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "高端 · 2K",
@@ -8109,7 +8105,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "俩BT · 2K",
@@ -8120,7 +8116,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "锦鲤 · 短剧",
@@ -8132,7 +8128,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "甜圈 · 短剧",
@@ -8144,7 +8140,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "岁岁 · 短剧",
@@ -8156,7 +8152,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "name": "U视 · 墙外",
@@ -8167,7 +8163,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "MiNO",
@@ -8177,7 +8173,7 @@
       "quickSearch": 1,
       "searchable": 1,
       "filterable": 1,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "Xb6v",
@@ -8186,7 +8182,7 @@
       "api": "csp_Xb6v",
       "searchable": 1,
       "filterable": 1,
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "猫猫",
@@ -8198,7 +8194,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "rfOX1voDIQhH8epBwpmIsuSspW+fnt3j0Gkxas3qVQ5bZRBVvSwnsuM5MOJ0isFT7Xq5Kctln34euXsyXL42Edzeou/SGHg=",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "橘子",
@@ -8210,7 +8206,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "rfOX1voDIQhH8epBwpmIsuSqvyXCz8r+lS8mcJ/xVR1aMxpf9CY77fshWb9Qi+9wjlHTW/B2wksy6y04VuIpAozGrejSUw==",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "兄弟",
@@ -8222,7 +8218,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "rfOb1uAWbkRHp7hdxprG9un3+SLP183q3ik3cJDiAwlFdF8L6SIvrvc9LrpTyIg76T7QJZdEkWNj43wiSaA0TJyQpu2IF2jsSLWFx7WkAmG40hFxJ1tI+Jf+EVG8DtoDRcNi+TtVGULnWrSz3EWnVcxR3EJhXnrwYWe1kJtNW5txuHAO",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/f78e7f35f6e342f27de9e855799248bd;md5;f78e7f35f6e342f27de9e855799248bd"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/9d27dfc2e257edd2f1a0f34a115be155;md5;9d27dfc2e257edd2f1a0f34a115be155"
     },
     {
       "key": "926",
@@ -8235,7 +8231,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/f78e7f35f6e342f27de9e855799248bd;md5;f78e7f35f6e342f27de9e855799248bd"
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/9d27dfc2e257edd2f1a0f34a115be155;md5;9d27dfc2e257edd2f1a0f34a115be155"
     },
     {
       "key": "诺雪",
@@ -8508,17 +8504,6 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
-      "key": "wujin",
-      "name": "影视 • 无尽",
-      "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
       "key": "csp_Czsapp",
       "name": "厂长",
       "type": 3,
@@ -8645,6 +8630,17 @@
       "type": 3,
       "jar": "https://wp.kayyw.com/f/EQ4Mu0/mao.jar",
       "api": "csp_Jpys"
+    },
+    {
+      "key": "csp_XYQHiker_兔小贝2",
+      "name": "兔小贝2(XYQH)",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "searchable": 0,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/%E5%85%94%E5%B0%8F%E8%B4%9D2.json",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
       "name": "热播 · 快速",
@@ -8917,6 +8913,18 @@
       "searchable": 0,
       "filterable": 1,
       "ext": "http://www.hktvyb.vip/",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
+      "key": "贱贱",
+      "name": "荐片 · 影视",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "playerType": "1",
+      "api": "./lib/apiv461drpy2.min.js",
+      "ext": "./lib/jp.js",
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
@@ -9295,7 +9303,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼儿启蒙.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "益智",
@@ -9306,7 +9314,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/益智动画.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "幼小衔接",
@@ -9317,7 +9325,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼小衔接.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "小灯塔",
@@ -9328,7 +9336,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔百科.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "小灯塔科学",
@@ -9339,7 +9347,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔科学.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "小灯塔地理",
@@ -9350,7 +9358,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔地理.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "小灯塔人文",
@@ -9361,7 +9369,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔人文.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "儿童拼音",
@@ -9372,7 +9380,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童拼音.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "儿童识字",
@@ -9383,7 +9391,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童识字.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "儿童英语",
@@ -9394,7 +9402,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童英语.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "儿童硬笔",
@@ -9405,7 +9413,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童硬笔.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "儿童思维",
@@ -9416,7 +9424,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童思维.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "儿童口才",
@@ -9427,7 +9435,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童口才.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "儿童编程",
@@ -9438,7 +9446,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童编程.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "儿童武术",
@@ -9449,7 +9457,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童武术.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "兴趣培养",
@@ -9460,7 +9468,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/兴趣培养.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "py_cctv_1",
@@ -9471,7 +9479,7 @@
       "quickSearch": 0,
       "filterable": 1,
       "ext": "https://download.kstore.space/download/3313/mao/py_cctv_1.py",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "ysjd",
@@ -9482,7 +9490,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/央视经典.json",
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "BiliHeji",
@@ -9499,7 +9507,7 @@
         "type": "rect",
         "ratio": 1.433
       },
-      "jar": "./jar/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar"
     },
     {
       "key": "酷影视",
