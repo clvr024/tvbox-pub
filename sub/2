@@ -710,20 +710,6 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
     },
     {
-      "key": "兔小贝",
-      "name": "兔小贝 • 儿童",
-      "type": 3,
-      "api": "csp_TuXiaoBei",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
-    },
-    {
       "key": "xkyk_4k_pan",
       "name": "影视 • 星光4K[直连]",
       "type": 1,
@@ -1878,6 +1864,20 @@
         ]
       },
       "timeout": 60,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
+    },
+    {
+      "key": "兔小贝",
+      "name": "兔小贝 • 儿童",
+      "type": 3,
+      "api": "csp_TuXiaoBei",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.618
+      },
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
     },
     {

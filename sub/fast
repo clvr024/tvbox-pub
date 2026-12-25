@@ -1355,20 +1355,6 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
-      "key": "兔小贝",
-      "name": "兔小贝 • 儿童",
-      "type": 3,
-      "api": "csp_TuXiaoBei",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/d9a7b9f8074eb7fac55ac64a5f045227;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
       "key": "豆瓣",
       "name": "豆瓣 • 首页",
       "type": 3,
@@ -1926,20 +1912,6 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/1b8ee310e5eb6e933e7c73e737aa527b;md5;1b8ee310e5eb6e933e7c73e737aa527b"
     },
     {
-      "key": "兔小贝",
-      "name": "兔小贝 • 儿童",
-      "type": 3,
-      "api": "csp_TuXiaoBei",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/1b8ee310e5eb6e933e7c73e737aa527b;md5;1b8ee310e5eb6e933e7c73e737aa527b"
-    },
-    {
       "key": "一起影视",
       "name": "一起 • APP",
       "type": 3,
@@ -2073,20 +2045,6 @@
       "changeable": 0,
       "style": {
         "type": "list"
-      },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/1b8ee310e5eb6e933e7c73e737aa527b;md5;1b8ee310e5eb6e933e7c73e737aa527b"
-    },
-    {
-      "key": "兔小贝",
-      "name": "兔小贝 • 儿童",
-      "type": 3,
-      "api": "csp_TuXiaoBei",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
       },
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/1b8ee310e5eb6e933e7c73e737aa527b;md5;1b8ee310e5eb6e933e7c73e737aa527b"
     },
@@ -2694,20 +2652,6 @@
       "changeable": 0,
       "style": {
         "type": "list"
-      },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
-    },
-    {
-      "key": "兔小贝",
-      "name": "兔小贝 • 儿童",
-      "type": 3,
-      "api": "csp_TuXiaoBei",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
       },
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
     },
