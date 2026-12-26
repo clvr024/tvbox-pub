@@ -773,6 +773,17 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/e0f7a48eceb1ae8362355dcee6f226a5;md5;e0f7a48eceb1ae8362355dcee6f226a5"
     },
     {
+      "key": "wujin",
+      "name": "影视 • 无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/e0f7a48eceb1ae8362355dcee6f226a5;md5;e0f7a48eceb1ae8362355dcee6f226a5"
+    },
+    {
       "key": "modu",
       "name": "影视 • 魔都",
       "type": 1,
@@ -788,17 +799,6 @@
       "name": "影视 • 360",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/e0f7a48eceb1ae8362355dcee6f226a5;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-    },
-    {
-      "key": "zuidazy",
-      "name": "影视 • 最大",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -1863,18 +1863,6 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/e0f7a48eceb1ae8362355dcee6f226a5;md5;e0f7a48eceb1ae8362355dcee6f226a5"
-    },
-    {
-      "key": "电影天堂",
-      "name": "影视 • 电影天堂",
-      "type": 1,
-      "api": "https://api.dyttcj.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playerType": 2,
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/e0f7a48eceb1ae8362355dcee6f226a5;md5;e0f7a48eceb1ae8362355dcee6f226a5"
     },
     {
