@@ -795,6 +795,28 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
     },
     {
+      "key": "zy360",
+      "name": "影视 • 360",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
+    },
+    {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
+    },
+    {
       "key": "zxzj",
       "name": "在线 · 秒播",
       "type": 3,
@@ -1852,6 +1874,18 @@
         "type": "rect",
         "ratio": 1.618
       },
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
+    },
+    {
+      "key": "电影天堂",
+      "name": "影视 • 电影天堂",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/0bee965f16e9128829fab50d6fa1d873;md5;0bee965f16e9128829fab50d6fa1d873"
     },
     {
