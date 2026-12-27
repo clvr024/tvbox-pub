@@ -61,19 +61,10 @@
       "changeable": 0
     },
     {
-      "key": "360资源",
-      "name": "360资源",
+      "key": "采集视频3",
+      "name": "采集视频3",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "厂长┃二号",
-      "name": "厂长 · 二号",
-      "type": 1,
-      "api": "https://api.changzhang.tv/api.php/provide/vod/",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -97,10 +88,10 @@
       "filterable": 0
     },
     {
-      "key": "金鹰资源",
-      "name": "金鹰资源",
+      "key": "🌼如意┃影视🌼",
+      "name": "如意 · 影视🌼",
       "type": 1,
-      "api": "https://jyzyapi.com/provide/vod/",
+      "api": "http://cj.rycjapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -415,6 +406,15 @@
       "ext": {
         "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
       }
+    },
+    {
+      "key": "360资源",
+      "name": "360资源",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     }
   ]
 }
