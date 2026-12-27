@@ -806,6 +806,17 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/e0f7a48eceb1ae8362355dcee6f226a5;md5;e0f7a48eceb1ae8362355dcee6f226a5"
     },
     {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/e0f7a48eceb1ae8362355dcee6f226a5;md5;e0f7a48eceb1ae8362355dcee6f226a5"
+    },
+    {
       "key": "zxzj",
       "name": "在线 · 秒播",
       "type": 3,
