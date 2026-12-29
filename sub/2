@@ -770,43 +770,10 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/551f688cb0134219eb6bb5a56ee18d5c;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
-      "key": "wujin",
-      "name": "影视 • 无尽",
-      "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/551f688cb0134219eb6bb5a56ee18d5c;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
       "key": "modu",
       "name": "影视 • 魔都",
       "type": 1,
       "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/551f688cb0134219eb6bb5a56ee18d5c;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
-      "key": "zy360",
-      "name": "影视 • 360",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/551f688cb0134219eb6bb5a56ee18d5c;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
-      "key": "zuidazy",
-      "name": "影视 • 最大",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -1879,6 +1846,17 @@
       "filterable": 1,
       "changeable": 1,
       "playerType": 2,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/551f688cb0134219eb6bb5a56ee18d5c;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "zy360",
+      "name": "影视 • 360",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/551f688cb0134219eb6bb5a56ee18d5c;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {

@@ -812,6 +812,12 @@
       "timeout": 10
     },
     {
+      "name": "港澳台",
+      "type": 0,
+      "url": "http://62.210.89.250:24696/?list=txt",
+      "playerType": 1
+    },
+    {
       "name": "最强国内直播(合并版)",
       "type": 0,
       "url": "http://127.0.0.1:10079/c/3600/null/http://127.0.0.1:35456/all.m3u",
@@ -1001,12 +1007,6 @@
       "url": "./lib/yo21.txt"
     },
     {
-      "name": "港澳台",
-      "type": 0,
-      "url": "http://62.210.89.250:24696/?list=txt",
-      "playerType": 1
-    },
-    {
       "name": "live",
       "type": 0,
       "url": "./tvlive.txt",
@@ -1106,15 +1106,6 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0
-    },
-    {
-      "key": "360资源",
-      "name": "360资源",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
     },
     {
       "key": "烂大街",
@@ -1512,24 +1503,6 @@
       "name": "速播资源",
       "type": 1,
       "api": "https://subocaiji.com/api.php/provide/vod/from/subyun/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
-      "key": "无尽COM",
-      "name": "无尽COM",
-      "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
-      "key": "最大资源",
-      "name": "最大资源",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
@@ -2228,30 +2201,6 @@
       "jar": "https://tv.菜妮丝.top/jar/feimao0528.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
     },
     {
-      "key": "采集集合",
-      "name": "采集集合+",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
-      "ext": "0",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
-      "key": "影视单播放",
-      "name": "影视播放",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/zh/2243.php",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
-      "key": "裤佬JS聚合",
-      "name": "采集 · 聚合",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
-      "searchable": 1,
-      "changeable": 1,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-    },
-    {
       "key": "360_spider",
       "name": "360影视",
       "type": 3,
@@ -2499,15 +2448,6 @@
       "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
-      "key": "異界",
-      "name": "異界",
-      "type": 3,
-      "api": "csp_Ysj",
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
       "key": "tiantang",
       "name": "天堂 · 资源",
       "type": 1,
@@ -2524,6 +2464,15 @@
         "大陆综艺"
       ],
       "hide": 1,
+      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "異界",
+      "name": "異界",
+      "type": 3,
+      "api": "csp_Ysj",
+      "searchable": 1,
+      "changeable": 0,
       "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
@@ -7368,6 +7317,58 @@
       "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
+      "key": "豆瓣2",
+      "name": "网络收集勿演示贩卖！严谨用于任何商业用途！",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "豆瓣1",
+      "name": "公告失效",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "config",
+      "name": "接口失效",
+      "type": 3,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1229/22/08f6e382a3d148aebc9899436683ec9b.jpg;md5;5f004ad6f4767a2197fce4aaaaa161be",
+      "api": "csp_Config",
+      "searchable": 0
+    },
+    {
+      "key": "应用商店",
+      "name": "本地包更新",
+      "type": 3,
+      "api": "csp_Market",
+      "searchable": 0,
+      "changeable": 0,
+      "ext": "https://a.nxog.top/zm/sd?b=tv",
+      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "py_douban",
+      "name": "接口软件永远免费",
+      "type": 3,
+      "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/py_douban.py",
+      "searchable": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "豆瓣4",
+      "name": "长期维护切勿贩卖",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
       "key": "Nostr",
       "name": "Nostr推荐",
       "type": 3,
@@ -7446,58 +7447,6 @@
         "type": "rect",
         "ratio": 1.433
       },
-      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
-      "key": "豆瓣2",
-      "name": "仅限测试用，请勿演示贩卖购买，谨防上当受骗！",
-      "type": 3,
-      "api": "csp_Douban",
-      "searchable": 0,
-      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
-      "key": "豆瓣1",
-      "name": "公告失效",
-      "type": 3,
-      "api": "csp_Douban",
-      "searchable": 0,
-      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
-      "key": "config",
-      "name": "接口失效",
-      "type": 3,
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1117/18/45678ed1358a44f98727c98d82eca819.jpg;md5;b18f7557c71aadb6940634372f8be59a",
-      "api": "csp_Config",
-      "searchable": 0
-    },
-    {
-      "key": "应用商店",
-      "name": "本地包更新",
-      "type": 3,
-      "api": "csp_Market",
-      "searchable": 0,
-      "changeable": 0,
-      "ext": "https://a.nxog.top/zm/sd?b=tv",
-      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
-      "key": "py_douban",
-      "name": "接口软件永远免费",
-      "type": 3,
-      "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/py_douban.py",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
-      "key": "豆瓣4",
-      "name": "长期维护切勿贩卖",
-      "type": 3,
-      "api": "csp_Douban",
-      "searchable": 0,
       "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
@@ -7701,6 +7650,16 @@
       "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
+      "key": "MiNO",
+      "name": "MiNO · 影视",
+      "type": 3,
+      "api": "csp_MiNO",
+      "quickSearch": 1,
+      "searchable": 1,
+      "filterable": 1,
+      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
       "key": "Xb6v",
       "name": "新版6V视频",
       "type": 3,
@@ -7762,16 +7721,6 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "rfOX1voDIQhH8epBwpmIsuSqvyXCz8r+lS8mcJ/xVR1aMxpf9CY77fshWb9Qi+9wjlHTW/B2wksy6y04VuIpAozGrejSUw==",
-      "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
-    },
-    {
-      "key": "MiNO",
-      "name": "MiNO · 影视",
-      "type": 3,
-      "api": "csp_MiNO",
-      "quickSearch": 1,
-      "searchable": 1,
-      "filterable": 1,
       "jar": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
@@ -8015,6 +7964,15 @@
       "jar": "http://我不是.摸鱼儿.top/by/jar/moyu.php;md5;0a9c6b44a20445a9b3c2a39763ef7cf1"
     },
     {
+      "key": "影视 • 360",
+      "name": "影视 • 360",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "暴風",
       "name": "暴風",
       "type": 1,
@@ -8187,6 +8145,30 @@
         "分类url": "https://silidm.com/show/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
         "分类": "电影$dianying#剧集$juji#动漫$dongman#综艺$zongyi"
       }
+    },
+    {
+      "key": "采集集合",
+      "name": "采集集合+",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
+      "ext": "0",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
+      "key": "影视单播放",
+      "name": "影视播放",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/zh/2243.php",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
+      "key": "裤佬JS聚合",
+      "name": "采集 · 聚合",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
+      "searchable": 1,
+      "changeable": 1,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
       "key": "肥猫的",
