@@ -442,22 +442,46 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
     },
     {
-      "key": "cj_360资源",
+      "key": "360",
       "name": "360",
       "type": 1,
-      "searchable": 0,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "https://360zy.com/api.php/provide/vod",
+      "api": "https://360zy.com/api.php/provide/vod?",
+      "searchable": 1,
+      "changeable": 1,
       "categories": [
-        "爽文短剧",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "古装片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
         "现代都市",
         "脑洞悬疑",
         "年代穿越",
         "古装仙侠",
-        "反转爽剧",
         "女频恋爱",
-        "成长逆袭"
+        "成长逆袭",
+        "反转爽剧"
       ],
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
     },
@@ -529,6 +553,15 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
+    },
+    {
+      "key": "爱奇艺资源",
+      "name": "爱奇艺资源",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
     },
     {
@@ -665,6 +698,17 @@
       "name": "影视 • 无尽",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
+    },
+    {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -1472,30 +1516,6 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/b81a5747f91e7169bdc7e3f68bd995e0;md5;b81a5747f91e7169bdc7e3f68bd995e0"
     },
     {
-      "key": "采集集合",
-      "name": "采集集合+",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
-      "ext": "0",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
-    },
-    {
-      "key": "影视单播放",
-      "name": "影视播放",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/zh/2243.php",
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
-    },
-    {
-      "key": "裤佬JS聚合",
-      "name": "采集 · 聚合",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
-      "searchable": 1,
-      "changeable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
-    },
-    {
       "key": "360_spider",
       "name": "360影视",
       "type": 3,
@@ -1503,17 +1523,6 @@
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
-      "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
-    },
-    {
-      "key": "csp_XYQHiker_兔小贝2",
-      "name": "兔小贝2(XYQH)",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 0,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/%E5%85%94%E5%B0%8F%E8%B4%9D2.json",
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/a04d6d7aaf9256629c06116f457d8901;md5;a04d6d7aaf9256629c06116f457d8901"
     },
     {
@@ -1771,23 +1780,12 @@
       "jar": "https://cdn.jsdmirror.cn/gh/clvr024/tvbox-pub@main/tvbox/jarcache/eed040a6247f375adbff7ec181f8e0d6;md5;eed040a6247f375adbff7ec181f8e0d6"
     },
     {
-      "key": "苹果",
-      "name": "苹果 · 不卡",
-      "type": 3,
-      "api": "csp_LiteAppleGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
       "key": "豆瓣",
       "name": "豆瓣 • 首页",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "一起影视",
@@ -1797,7 +1795,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "半日99",
@@ -1812,14 +1810,14 @@
         "buildNumber": "2001",
         "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "三六零",
       "name": "三六零 • 视频",
       "type": 3,
       "api": "csp_SP360",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "搬运",
@@ -1829,7 +1827,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "即刻",
@@ -1843,7 +1841,7 @@
         "type": "list"
       },
       "timeout": 60,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "七猫短剧",
@@ -1851,7 +1849,7 @@
       "type": 3,
       "api": "csp_ShortQimao",
       "genre": "shortdrama",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "围观短剧",
@@ -1859,14 +1857,14 @@
       "type": 3,
       "api": "csp_ShortWeiguan",
       "genre": "shortdrama",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "独播影视",
       "name": "独播 • 影视",
       "type": 3,
       "api": "csp_Duboku",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "爱看机器人",
@@ -1876,7 +1874,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "稀饭动漫",
@@ -1885,7 +1883,7 @@
       "api": "csp_AnimeXifan",
       "searchable": 1,
       "quickSearch": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "吉里动漫",
@@ -1894,7 +1892,7 @@
       "api": "csp_AnimeGiri",
       "searchable": 1,
       "quickSearch": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "呦呦DJ",
@@ -1907,7 +1905,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "听友听书",
@@ -1920,7 +1918,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "博看听书",
@@ -1933,7 +1931,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "一起影视",
@@ -1943,7 +1941,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "搬运",
@@ -1953,7 +1951,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "即刻",
@@ -1967,7 +1965,7 @@
         "type": "list"
       },
       "timeout": 60,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "七猫短剧",
@@ -1975,7 +1973,7 @@
       "type": 3,
       "api": "csp_ShortQimao",
       "genre": "shortdrama",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "围观短剧",
@@ -1983,14 +1981,14 @@
       "type": 3,
       "api": "csp_ShortWeiguan",
       "genre": "shortdrama",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "独播影视",
       "name": "独播 • 影视",
       "type": 3,
       "api": "csp_Duboku",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "爱看机器人",
@@ -2000,7 +1998,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "稀饭动漫",
@@ -2009,7 +2007,7 @@
       "api": "csp_AnimeXifan",
       "searchable": 1,
       "quickSearch": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "吉里动漫",
@@ -2018,7 +2016,7 @@
       "api": "csp_AnimeGiri",
       "searchable": 1,
       "quickSearch": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "呦呦DJ",
@@ -2031,7 +2029,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "听友听书",
@@ -2044,7 +2042,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "博看听书",
@@ -2057,69 +2055,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "csp_DyGod",
-      "name": "电影天堂",
-      "type": 3,
-      "api": "csp_DyGod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "csp_BLSGod",
-      "name": "80S影视",
-      "type": 3,
-      "api": "csp_BLSGod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "360_spider",
-      "name": "360影视",
-      "type": 3,
-      "api": "csp_SP360",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "csp_XYQHiker_兔小贝2",
-      "name": "兔小贝2(XYQH)",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 0,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "./XYQHiker/兔小贝2.json",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "csp_XYQHiker_播视童趣",
-      "name": "播视童趣(XYQH)",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": "./XYQHiker/播视童趣.json",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "csp_Djuu",
-      "name": "DJ悠悠",
-      "type": 3,
-      "api": "csp_Djuu",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "豆瓣",
@@ -2131,7 +2067,69 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "./js/douban.js",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "苹果",
+      "name": "苹果 · 不卡",
+      "type": 3,
+      "api": "csp_LiteAppleGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "csp_DyGod",
+      "name": "电影天堂",
+      "type": 3,
+      "api": "csp_DyGod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "csp_BLSGod",
+      "name": "80S影视",
+      "type": 3,
+      "api": "csp_BLSGod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "360_spider",
+      "name": "360影视",
+      "type": 3,
+      "api": "csp_SP360",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1,
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "csp_XYQHiker_播视童趣",
+      "name": "播视童趣(XYQH)",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "./XYQHiker/播视童趣.json",
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "csp_Djuu",
+      "name": "DJ悠悠",
+      "type": 3,
+      "api": "csp_Djuu",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1,
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "豆瓣",
@@ -2139,7 +2137,7 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "苹果",
@@ -2160,7 +2158,7 @@
         "version": "1.0.0.3",
         "decrypt": "0"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "csp_zhibo_douyu",
@@ -2171,7 +2169,7 @@
       "quickSearch": 0,
       "filterable": 1,
       "ext": "https://agit.ai/fantaiying/dr_py/raw/branch/main/js/斗鱼直播.js",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "csp_zhibo_huya",
@@ -2182,7 +2180,7 @@
       "quickSearch": 0,
       "filterable": 1,
       "ext": "https://agit.ai/fantaiying/dr_py/raw/branch/main/js/虎牙直播.js",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "苹果",
@@ -2217,7 +2215,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "非凡资源",
@@ -2227,7 +2225,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "金鹰资源",
@@ -2236,7 +2234,7 @@
       "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
       "searchable": 1,
       "quickSearch": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "360_spider",
@@ -2246,14 +2244,14 @@
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "18AV",
       "name": "18AV",
       "type": 3,
       "api": "csp_Eighteen",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "csp_Netflav",
@@ -2267,7 +2265,7 @@
       "name": "金牌 · 影视",
       "type": 3,
       "api": "csp_Jpys",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "厂长",
@@ -2279,18 +2277,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.czzymovie.com/",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "csp_XYQHiker_兔小贝2",
-      "name": "兔小贝2",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://jihulab.com/ymz1231/json/-/raw/main/兔小贝2.json",
-      "jar": "https://jihulab.com/ymz1231/jar/-/raw/main/ymz.jar"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "Douban",
@@ -2307,7 +2294,7 @@
           "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
         }
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "Kanqiu",
@@ -2321,7 +2308,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "dr_兔小贝",
@@ -2336,7 +2323,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "tiantang",
@@ -2355,7 +2342,7 @@
         "大陆综艺"
       ],
       "hide": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "戏 曲",
@@ -2366,7 +2353,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://z.qiqiv.cn/666/json/Blixq.json",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "相声小品",
@@ -2377,7 +2364,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://z.qiqiv.cn/666/json/Blixs.json",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "影视工厂",
@@ -2389,7 +2376,7 @@
       "ext": {
         "分类url": "https://www.alkywg.com/"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "Douban",
@@ -2398,20 +2385,11 @@
       "api": "csp_Douban",
       "searchable": 0,
       "filterable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "豆瓣",
-      "name": "新年快乐🥮免费分享",
-      "type": 3,
-      "api": "csp_Douban",
-      "jar": "https://gitee.com/KYSY1/dyy/raw/master/bh2601251.jar",
-      "searchable": 0,
-      "changeable": 1
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "剧圈99",
-      "name": "剧圈 · 十七",
+      "name": "剧圈丨弹幕",
       "type": 3,
       "api": "csp_App99",
       "ext": {
@@ -2423,70 +2401,7 @@
         "buildNumber": "2002",
         "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "csp_Djuu",
-      "name": "嗨歌 · 悠悠",
-      "type": 3,
-      "api": "csp_Djuu",
-      "jar": "https://raw.giteeusercontent.com/taoyong1/jk/raw/master/custom_spider.jar",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1
-    },
-    {
-      "key": "csp_Dm84",
-      "name": "巴士 · 动漫",
-      "type": 3,
-      "api": "csp_Dm84",
-      "searchable": 0,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 10,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "厂长",
-      "name": "厂长 · 不卡",
-      "type": 3,
-      "api": "csp_NewCz",
-      "timeout": 15,
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "https://www.czzy77.com/",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "苹果",
-      "name": "苹果 · 换ljk播放器",
-      "type": 3,
-      "api": "csp_LiteApple",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
-    },
-    {
-      "key": "豆瓣",
-      "name": "新年快乐🥮免费分享",
-      "type": 3,
-      "api": "csp_Douban",
-      "jar": "https://gitee.com/KYSY1/dyy/raw/master/bh2601251.jar",
-      "searchable": 0,
-      "changeable": 1
-    },
-    {
-      "key": "csp_Djuu",
-      "name": "嗨歌 · 悠悠",
-      "type": 3,
-      "api": "csp_Djuu",
-      "jar": "https://raw.giteeusercontent.com/taoyong1/jk/raw/master/custom_spider.jar",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "厂长",
@@ -2497,14 +2412,14 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://cz01.vip",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "独播影视",
       "name": "独播｜弹幕",
       "type": 3,
       "api": "csp_Duboku",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "爱看机器人",
@@ -2514,7 +2429,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "天堂",
@@ -2535,7 +2450,7 @@
         "version": "3.0.0.7",
         "decrypt": "0"
       },
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "指南",
@@ -2546,7 +2461,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 60,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "人人",
@@ -2557,7 +2472,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 60,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "围观短剧",
@@ -2569,7 +2484,87 @@
       "quickSearch": 1,
       "filterable": 1,
       "genre": "shortdrama",
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "豆瓣",
+      "name": "新年快乐🥮免费分享",
+      "type": 3,
+      "api": "csp_Douban",
+      "jar": "https://gitee.com/KYSY1/dyy/raw/master/bh2601251.jar",
+      "searchable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "csp_Jpys",
+      "name": "金牌 · 三一",
+      "type": 3,
+      "api": "csp_moyu.Jpys",
+      "ext": "https://m.vv3nwjk.com",
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "csp_Djuu",
+      "name": "嗨歌 · 悠悠",
+      "type": 3,
+      "api": "csp_Djuu",
+      "jar": "https://raw.giteeusercontent.com/taoyong1/jk/raw/master/custom_spider.jar",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1
+    },
+    {
+      "key": "csp_Dm84",
+      "name": "巴士 · 动漫",
+      "type": 3,
+      "api": "csp_Dm84",
+      "searchable": 0,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 10,
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "厂长",
+      "name": "厂长 · 不卡",
+      "type": 3,
+      "api": "csp_NewCz",
+      "timeout": 15,
+      "playerType": 2,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "https://www.czzy77.com/",
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "苹果",
+      "name": "苹果 · 换ljk播放器",
+      "type": 3,
+      "api": "csp_LiteApple",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
+    },
+    {
+      "key": "豆瓣",
+      "name": "新年快乐🥮免费分享",
+      "type": 3,
+      "api": "csp_Douban",
+      "jar": "https://gitee.com/KYSY1/dyy/raw/master/bh2601251.jar",
+      "searchable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "csp_Djuu",
+      "name": "嗨歌 · 悠悠",
+      "type": 3,
+      "api": "csp_Djuu",
+      "jar": "https://raw.giteeusercontent.com/taoyong1/jk/raw/master/custom_spider.jar",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1
     },
     {
       "key": "一起影视",
@@ -3881,7 +3876,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "jar": "./jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847"
+      "jar": "./spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c"
     },
     {
       "key": "低端",
