@@ -1969,6 +1969,14 @@
         "ratio": 1.433
       },
       "ext": "http://我不是.摸鱼儿.top/json/cctv.json"
+    },
+    {
+      "key": "vnzyz.com",
+      "name": "越南",
+      "type": 1,
+      "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "filterable": 1
     }
   ]
 }
